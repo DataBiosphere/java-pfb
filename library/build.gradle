@@ -3,7 +3,7 @@ plugins {
     id 'maven-publish'
     id 'bio.terra.pfb.java-library-conventions'
     id 'com.github.davidmc24.gradle.plugin.avro' version '1.9.1'
-    id 'me.champeau.jmh' version '0.7.3'
+    id 'me.champeau.jmh' version '0.7.4'
     id 'com.google.cloud.artifactregistry.gradle-plugin' version '2.1.5'
 }
 
@@ -20,9 +20,9 @@ repositories {
 
 dependencies {
     api "org.apache.avro:avro:1.12.2"
-    implementation 'ch.qos.logback:logback-classic:1.6.3'
+    implementation 'ch.qos.logback:logback-classic:1.6.8'
     testImplementation 'org.json:json:20260522'
-    testImplementation 'com.fasterxml.jackson.core:jackson-databind:2.22.2'
+    testImplementation 'com.fasterxml.jackson.core:jackson-databind:2.23.0'
     testImplementation 'org.skyscreamer:jsonassert:1.5.3'
 }
 
